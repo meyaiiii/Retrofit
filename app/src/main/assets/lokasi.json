@@ -1,0 +1,36 @@
+[
+  { "code": "33", "name": "PROVINSI JAWA TENGAH", "level": "provinsi", "parent": null },
+
+  { "code": "33.15", "name": "KABUPATEN GROBOGAN", "level": "kabupaten", "parent": "33" },
+
+  { "code": "33.15.01", "name": "Kecamatan Kedungjati", "level": "kecamatan", "parent": "33.15" },
+  { "code": "33.15.01.2001", "name": "Desa Kedungjati", "level": "desa", "parent": "33.15.01" },
+  { "code": "33.15.01.2002", "name": "Desa Klitikan", "level": "desa", "parent": "33.15.01" },
+
+  { "code": "33.15.11", "name": "Kecamatan Toroh", "level": "kecamatan", "parent": "33.15" },
+  { "code": "33.15.11.2001", "name": "Desa Depok", "level": "desa", "parent": "33.15.11" },
+  { "code": "33.15.11.2002", "name": "Desa Toroh", "level": "desa", "parent": "33.15.11" },
+
+  { "code": "33.15.12", "name": "Kecamatan Purwodadi", "level": "kecamatan", "parent": "33.15" },
+  { "code": "33.15.12.1001", "name": "Kelurahan Kuripan", "level": "desa", "parent": "33.15.12" },
+  { "code": "33.15.12.1002", "name": "Kelurahan Purwodadi", "level": "desa", "parent": "33.15.12" },
+  { "code": "33.15.12.2004", "name": "Desa Danyang", "level": "desa", "parent": "33.15.12" },
+
+  { "code": "33.15.19", "name": "Kecamatan Tegowanu", "level": "kecamatan", "parent": "33.15" },
+  { "code": "33.15.19.2001", "name": "Desa Tegowanu Wetan", "level": "desa", "parent": "33.15.19" },
+  { "code": "33.15.19.2002", "name": "Desa Tegowanu Kulon", "level": "desa", "parent": "33.15.19" },
+  { "code": "33.15.19.2003", "name": "Desa Pepe", "level": "desa", "parent": "33.15.19" },
+  { "code": "33.15.19.2004", "name": "Desa Mangunsari", "level": "desa", "parent": "33.15.19" },
+  { "code": "33.15.19.2005", "name": "Desa Gebangan", "level": "desa", "parent": "33.15.19" },
+  { "code": "33.15.19.2006", "name": "Desa Curug", "level": "desa", "parent": "33.15.19" },
+  { "code": "33.15.19.2007", "name": "Desa Cangkring", "level": "desa", "parent": "33.15.19" },
+  { "code": "33.15.19.2008", "name": "Desa Kejawan", "level": "desa", "parent": "33.15.19" },
+  { "code": "33.15.19.2009", "name": "Desa Tlogorejo", "level": "desa", "parent": "33.15.19" },
+  { "code": "33.15.19.2010", "name": "Desa Tajemsari", "level": "desa", "parent": "33.15.19" },
+  { "code": "33.15.19.2011", "name": "Desa Karangpasar", "level": "desa", "parent": "33.15.19" },
+  { "code": "33.15.19.2012", "name": "Desa Medani", "level": "desa", "parent": "33.15.19" },
+  { "code": "33.15.19.2013", "name": "Desa Sukorejo", "level": "desa", "parent": "33.15.19" },
+  { "code": "33.15.19.2014", "name": "Desa Tanggirejo", "level": "desa", "parent": "33.15.19" },
+  { "code": "33.15.19.2015", "name": "Desa Kebonagung", "level": "desa", "parent": "33.15.19" },
+  { "code": "33.15.19.2016", "name": "Desa Gaji", "level": "desa", "parent": "33.15.19" }
+]
